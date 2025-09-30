@@ -1,0 +1,7 @@
+{
+  "name": "Ionic_capacitor_ivan",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
